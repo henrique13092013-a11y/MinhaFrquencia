@@ -1,0 +1,18 @@
+{
+  "name": "MinhaFrequência 2.0 — homologação",
+  "short_name": "MinhaFrequência 2",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f7",
+  "theme_color": "#172b3e",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
