@@ -1,0 +1,21 @@
+{
+  "name": "MinhaFrequência 2.0.2 — teste",
+  "short_name": "MF 2.0.2 teste",
+  "description": "Agenda acadêmica com histórico pesquisável de aulas, frequência e progresso das disciplinas.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121827",
+  "theme_color": "#121827",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "orientation": "portrait-primary",
+  "id": "./"
+}
